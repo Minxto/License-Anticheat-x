@@ -1,0 +1,19 @@
+{
+  "keys": {
+    "ERIS-1M-A7B2-C9D4": { "type": "monthly" },
+    "ERIS-1M-E1F6-G8H3": { "type": "monthly" },
+    "ERIS-1M-J2K5-L7M9": { "type": "monthly" },
+    "ERIS-1M-N4P8-Q1R6": { "type": "monthly" },
+    "ERIS-1M-S3T0-U5V2": { "type": "monthly" },
+    "ERIS-1M-W7X9-Y4Z8": { "type": "monthly" },
+    "ERIS-1M-B1C6-D2E0": { "type": "monthly" },
+    "ERIS-1M-F5G3-H8I7": { "type": "monthly" },
+    "ERIS-LT-K9L2-M4N6": { "type": "lifetime" },
+    "ERIS-LT-P0Q5-R8S1": { "type": "lifetime" },
+    "ERIS-LT-T3U7-V2W9": { "type": "lifetime" },
+    "ERIS-LT-X6Y1-Z4A8": { "type": "lifetime" },
+    "ERIS-LT-B5C0-D9E3": { "type": "lifetime" },
+    "ERIS-LT-F7G2-H6I1": { "type": "lifetime" },
+    "ERIS-LT-J8K4-L0M5": { "type": "lifetime" }
+  }
+}

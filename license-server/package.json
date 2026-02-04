@@ -1,0 +1,13 @@
+{
+  "name": "erisac-license-server",
+  "version": "1.0.0",
+  "description": "Serveur de licence ErisAC - clés 1 mois / Lifetime + verrouillage par serveur",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "add-key": "node add-key.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
